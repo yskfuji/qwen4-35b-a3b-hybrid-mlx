@@ -1,0 +1,10 @@
+*.safetensors
+*.gguf
+*.bin
+*.npz
+weights/
+cache/
+.venv/
+draft/
+splash-subset/
+splash-data/
